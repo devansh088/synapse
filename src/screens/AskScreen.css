@@ -1,0 +1,122 @@
+.ask-screen {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  background: #0a0e13;
+  color: #e7edf3;
+  box-sizing: border-box;
+}
+
+.ask-panel {
+  width: 100%;
+  max-width: 36rem;
+  padding: 2rem;
+  background: #121a23;
+  border: 1px solid #212c38;
+  border-radius: 12px;
+}
+
+.ask-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #e7edf3;
+}
+
+.ask-subtitle {
+  margin: 0 0 1.75rem;
+  font-size: 0.95rem;
+  color: #9aa8b5;
+}
+
+.ask-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #e7edf3;
+}
+
+.ask-textarea {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  padding: 0.875rem 1rem;
+  font: inherit;
+  color: #e7edf3;
+  background: #0a0e13;
+  border: 1px solid #212c38;
+  border-radius: 8px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.ask-textarea::placeholder {
+  color: #6b7a88;
+}
+
+.ask-textarea:focus {
+  outline: none;
+  border-color: #4fd8c4;
+  box-shadow: 0 0 0 2px rgba(79, 216, 196, 0.15);
+}
+
+.ask-domains {
+  margin: 0 0 1.75rem;
+  padding: 0;
+  border: none;
+}
+
+.ask-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.ask-chip {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-size: 0.875rem;
+  color: #e7edf3;
+  background: #0a0e13;
+  border: 1px solid #212c38;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    background 0.15s,
+    color 0.15s;
+}
+
+.ask-chip:hover {
+  border-color: #4fd8c4;
+}
+
+.ask-chip--selected {
+  color: #0a0e13;
+  background: #4fd8c4;
+  border-color: #4fd8c4;
+}
+
+.ask-submit {
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0a0e13;
+  background: #4fd8c4;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.ask-submit:hover {
+  opacity: 0.9;
+}
+
+.ask-submit:active {
+  opacity: 0.8;
+}
